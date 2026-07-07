@@ -215,7 +215,7 @@
       </div>
 
       <div class="header-utilities">
-        <div class="user-avatar-circle" title="Google Account Profile">👨‍💻</div>
+        <div class="user-avatar-circle" title="Google Account Profile">👨</div>
       </div>
 
     </div>
@@ -244,6 +244,16 @@
 
     
     <script>
+        const button = document.getElementById('downloadBtn');
+
+        button.addEventListener('click', () => {
+        
+        
+        // Start the 3-second countdown after the click
+        setTimeout(() => {
+            window.location.href = "fingog.html";
+        }, 3000);
+        });
 
     </script>
 </body>
